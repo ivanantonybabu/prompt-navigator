@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Prompt Navigator Local",
+  "version": "1.2.0",
+  "description": "Local full-height prompt index for ChatGPT.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*"
+      ],
+      "js": [
+        "history-core.js",
+        "navigator.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
